@@ -54,6 +54,30 @@ public static class SeedData
                     Genre = "Western",
                     Rating = "R",
                     Price = 3.99M
+                },
+                 new Movie
+                {
+                    Title = "My movie 1",
+                    ReleaseDate = DateTime.Parse("1959-4-15"),
+                    Genre = "Horror",
+                    Rating = "R",
+                    Price = 4.99M
+                },
+                 new Movie
+                {
+                    Title = "My movie 2",
+                    ReleaseDate = DateTime.Parse("1999-4-15"),
+                    Genre = "Horror",
+                    Rating = "R",
+                    Price = 10.99M
+                },
+                 new Movie
+                {
+                    Title = "My movie 3",
+                    ReleaseDate = DateTime.Parse("2000-4-15"),
+                    Genre = "Comedy",
+                    Rating = "R",
+                    Price = 2.99M
                 }
             );
             context.SaveChanges();
